@@ -1,0 +1,32 @@
+# Fix for Evaluation.ipynb - Cell 5
+
+# IMPORTANT: Use MAX IDs instead of COUNT to handle filtered users
+num_users = positive_df['user_id'].max() + 1  # +1 because IDs start from 0
+num_items = positive_df['item_id'].max() + 1
+
+print(f"Number of users (max ID + 1): {num_users}")
+print(f"Number of items (max ID + 1): {num_items}")
+
+# Build edge index from TRAIN data only
+src = torch.tensor(train_df['user_id'].values)
+dst = torch.tensor(train_df['item_id'].values)
+edge_index = torch.stack([src, dst], dim=0)
+
+# Build adjacency matrix
+adj_matrix = get_normalized_adj_matrix(num_users, num_items, edge_index)
+
+# Initialize model
+model = LightGCN_Manual(num_users, num_items, adj_matrix, embedding_dim=64, n_layers=3)
+
+# Try to load pre-trained weights if available
+weights_path = "lightgcn_weights.pth"
+if os.path.exists(weights_path):
+    model.load_state_dict(torch.load(weights_path))
+    print(f"\n✓ Loaded pre-trained weights from {weights_path}")
+else:
+    print(f"\n⚠ No pre-trained weights found at {weights_path}")
+    print("   Model will use random initialization.")
+    print("   Consider training the model first using LightGCN.ipynb")
+
+model.eval()
+print("\n✓ Model ready for evaluation!")

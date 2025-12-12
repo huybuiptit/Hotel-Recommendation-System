@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="eeede6da-8be3-47a1-96b6-2b3569e6c496" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Hotel_recommendation_system.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/EVALUATION_GUIDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MODEL_COMPARISON_SUMMARY.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QUICKSTART.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/7282_1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/EVALUATION_RESULTS.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/Evaluation.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/FIX_Cell5.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/LightGCN.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/MF.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/MODEL_COMPARISON.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/all_metrics_summary.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/artifacts.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/hit_rate_analysis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/improvement_heatmap.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/lightgcn_weights.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/metrics_comparison.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/mf_weights.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/model_comparison_charts.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/ndcg_performance.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/precision_recall_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/quick_evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notebooks/show_results.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/compare_models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_processing_chart.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/evaluate_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/evaluation_metrics.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/long_tail_distribution.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/performance_visualization.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/rating_distribution.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sparsity_heatmap.png" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="36PyxCaz5GMoC3ct1hFCfnYglDm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.build_cbf.executor&quot;: &quot;Run&quot;,
+    &quot;Python.check.executor&quot;: &quot;Run&quot;,
+    &quot;Python.config.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_processing_chart.executor&quot;: &quot;Run&quot;,
+    &quot;Python.evaluate.executor&quot;: &quot;Run&quot;,
+    &quot;Python.evaluate_hybird.executor&quot;: &quot;Run&quot;,
+    &quot;Python.evaluate_model.executor&quot;: &quot;Run&quot;,
+    &quot;Python.evaluation_metrics.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.performance_visualization.executor&quot;: &quot;Run&quot;,
+    &quot;Python.preprocess_lightGCN.executor&quot;: &quot;Run&quot;,
+    &quot;Python.train_lightgcn.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Hotel_recommendation_system/data/raw&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Hotel_recommendation_system\data\raw" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Hotel_recommendation_system\data" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-7e47963ff851-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.515" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="eeede6da-8be3-47a1-96b6-2b3569e6c496" name="Changes" comment="" />
+      <created>1764922745010</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764922745010</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -1,0 +1,34 @@
+==========================================================================================
+                              KẾT QUẢ ĐÁNH GIÁ HIỆU SUẤT
+==========================================================================================
+
+┌─────────────────────┬─────────────┬────────────────────────────────────────┐
+│ Metric              │    Score    │ Ý nghĩa                                │
+├─────────────────────┼─────────────┼────────────────────────────────────────┤
+│ HitRate@10          │    0.4690   │ Tỷ lệ hit top-10                       │
+│ HitRate@20          │    0.5517   │ Tỷ lệ hit top-20                       │
+│ HitRate@5           │    0.3409   │ Tỷ lệ hit top-5                        │
+│ HitRate@50          │    0.7128   │ Tỷ lệ hit top-50                       │
+│ MRR                 │    0.2534   │ Vị trí trung bình item đúng đầu tiên   │
+│ NDCG@10             │    0.1710   │ Chất lượng ranking top-10              │
+│ NDCG@20             │    0.1885   │ Chất lượng ranking top-20              │
+│ NDCG@5              │    0.1471   │ Chất lượng ranking top-5               │
+│ NDCG@50             │    0.2220   │ Chất lượng ranking top-50              │
+│ Precision@10        │    0.0570   │ Độ chính xác top-10                    │
+│ Precision@20        │    0.0381   │ Độ chính xác top-20                    │
+│ Precision@5         │    0.0756   │ Độ chính xác top-5                     │
+│ Precision@50        │    0.0248   │ Độ chính xác top-50                    │
+│ Recall@10           │    0.2191   │ Độ bao phủ top-10                      │
+│ Recall@20           │    0.2783   │ Độ bao phủ top-20                      │
+│ Recall@5            │    0.1521   │ Độ bao phủ top-5                       │
+│ Recall@50           │    0.4014   │ Độ bao phủ top-50                      │
+└─────────────────────┴─────────────┴────────────────────────────────────────┘
+
+📊 Biểu đồ đã được tạo:
+   ✓ metrics_comparison.png - So sánh tất cả metrics
+   ✓ precision_recall_curve.png - Đường cong Precision-Recall
+   ✓ ndcg_performance.png - Phân tích NDCG
+   ✓ hit_rate_analysis.png - Phân tích Hit Rate
+   ✓ all_metrics_summary.png - Tổng hợp toàn bộ
+
+==========================================================================================
